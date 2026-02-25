@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huyền Thoại Thể Thao</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat', sans-serif;
+    color:#222;
+
+    /* nền sáng nhiều lớp */
+    background:
+        radial-gradient(circle at 20% 30%, rgba(255,0,120,0.4), transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(0,200,255,0.4), transparent 40%),
+        linear-gradient(135deg,#4e73df,#6f42c1,#17a2b8);
+
+    background-attachment:fixed;
+}
+
+/* HEADER */
+h1{
+    text-align:center;
+    padding:40px 0;
+    font-family:'Anton', sans-serif;
+    font-size:65px;
+    letter-spacing:4px;
+    color:white;
+    text-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+/* MENU */
+.menu{
+    text-align:center;
+    margin:30px 0;
+}
+
+.menu button{
+    padding:15px 35px;
+    margin:10px;
+    font-size:18px;
+    font-weight:800;
+    border:none;
+    border-radius:40px;
+    cursor:pointer;
+    color:white;
+    transition:0.3s;
+}
+
+.menu button:nth-child(1){
+    background:linear-gradient(45deg,#ff416c,#ff4b2b);
+}
+
+.menu button:nth-child(2){
+    background:linear-gradient(45deg,#0072ff,#00c6ff);
+}
+
+.menu button:nth-child(3){
+    background:linear-gradient(45deg,#00b09b,#96c93d);
+}
+
+.menu button:hover{
+    transform:scale(1.1);
+}
+
+/* CONTAINER */
+.container{
+    width:85%;
+    margin:auto;
+    padding-bottom:60px;
+}
+
+/* CARD */
+.player{
+    display:flex;
+    background:white;
+    border-radius:20px;
+    margin-bottom:40px;
+    overflow:hidden;
+    box-shadow:0 15px 30px rgba(0,0,0,0.25);
+    transition:0.4s;
+}
+
+.player:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.35);
+}
+
+.player img{
+    width:300px;
+    height:360px;
+    object-fit:cover;
+}
+
+/* INFO */
+.info{
+    padding:30px;
+    flex:1;
+}
+
+.info h2{
+    font-family:'Anton', sans-serif;
+    font-size:38px;
+    margin-bottom:10px;
+    color:#4e73df;
+}
+
+table{
+    margin:15px 0;
+}
+
+td{
+    padding:6px 12px;
+}
+
+td:first-child{
+    font-weight:800;
+    color:#ff416c;
+}
+
+.section{
+    display:none;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .player{
+        flex-direction:column;
+    }
+    .player img{
+        width:100%;
+        height:300px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🏆 CÁC HUYỀN THOẠI THỂ THAO 🏆</h1>
+
+<div class="menu">
+<button onclick="show('football')">⚽ Bóng Đá</button>
+<button onclick="show('basketball')">🏀 Bóng Rổ</button>
+<button onclick="show('badminton')">🏸 Cầu Lông</button>
+</div>
+
+<div class="container">
+
+<!-- ================= BÓNG ĐÁ ================= -->
+<div id="football" class="section">
+
+<h1>⚽ BÓNG ĐÁ</h1>
+
+<!-- Shevchenko -->
+<div class="player">
+<img src="https://i.postimg.cc/66fZLTcy/8e4b2c408721025bba07c62b5225805b.jpg">
+<div class="info">
+<h2>Andriy Shevchenko</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Ukraine</td></tr>
+<tr><td>Năm sinh:</td><td>1976</td></tr>
+<tr><td>Vị trí:</td><td>Tiền đạo</td></tr>
+<tr><td>CLB nổi bật:</td><td>AC Milan</td></tr>
+<tr><td>Quả Bóng Vàng:</td><td>2004</td></tr>
+</table>
+<p>Andriy Shevchenko là huyền thoại bóng đá Ukraine, nổi tiếng với khả năng dứt điểm lạnh lùng và chọn vị trí thông minh.
+Anh tỏa sáng trong màu áo AC Milan, vô địch UEFA Champions League 2002–03 và giành Ballon d'Or năm 2004.
+Shevchenko được xem là một trong những tiền đạo xuất sắc nhất châu Âu đầu thế kỷ 21.</p>
+</div>
+</div>
+
+<!-- Kaká -->
+<div class="player">
+<img src="https://i.postimg.cc/fRbZKKnh/kaka-2-1630-1669693231414351288723.jpg">
+<div class="info">
+<h2>Kaká</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Brazil</td></tr>
+<tr><td>Năm sinh:</td><td>1982</td></tr>
+<tr><td>Vị trí:</td><td>Tiền vệ công</td></tr>
+<tr><td>CLB nổi bật:</td><td>AC Milan</td></tr>
+<tr><td>Quả Bóng Vàng:</td><td>2007</td></tr>
+</table>
+<p>Kaká là tiền vệ tấn công người Brazil, nổi tiếng với phong cách chơi bóng thanh thoát và những pha bứt tốc đầy kỹ thuật.
+Anh tỏa sáng rực rỡ trong màu áo AC Milan, vô địch UEFA Champions League 2006–07.
+Năm 2007, Kaká giành Ballon d'Or và được xem là một trong những tiền vệ xuất sắc nhất thế hệ của mình.</p>
+</div>
+</div>
+
+<!-- Messi -->
+<div class="player">
+<img src="https://i.postimg.cc/W30P3YrC/messi.webp">
+<div class="info">
+<h2>Lionel Messi</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Argentina</td></tr>
+<tr><td>Năm sinh:</td><td>1987</td></tr>
+<tr><td>Vị trí:</td><td>Tiền đạo</td></tr>
+<tr><td>CLB nổi bật:</td><td>Barcelona</td></tr>
+<tr><td>Quả Bóng Vàng:</td><td>8 lần</td></tr>
+</table>
+<p>Messi là thiên tài người Argentina, nổi bật với kỹ thuật rê bóng và khả năng kiến tạo xuất sắc.
+Anh giành nhiều danh hiệu lớn cùng FC Barcelona và lập kỷ lục 8 Quả Bóng Vàng.
+Messi được coi là một trong những cầu thủ xuất sắc nhất mọi thời đại.</p>
+</div>
+</div>
+
+<!-- Ronaldo -->
+<div class="player">
+<img src="https://i.postimg.cc/28kfkw50/Getty-Images888822672.webp">
+<div class="info">
+<h2>Cristiano Ronaldo</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Bồ Đào Nha</td></tr>
+<tr><td>Năm sinh:</td><td>1985</td></tr>
+<tr><td>Vị trí:</td><td>Tiền đạo</td></tr>
+<tr><td>CLB nổi bật:</td><td>Real Madrid</td></tr>
+<tr><td>Quả Bóng Vàng:</td><td>5 lần</td></tr>
+</table>
+<p>Cristiano Ronaldo là biểu tượng của ý chí và sự kỷ luật trong bóng đá hiện đại.
+Anh tỏa sáng rực rỡ tại Real Madrid CF với 5 Champions League và 5 Quả Bóng Vàng.
+Ronaldo nổi tiếng với thể lực vượt trội và khả năng ghi bàn đáng kinh ngạc.</p>
+</div>
+</div>
+
+<!-- Zidane -->
+<div class="player">
+<img src="https://i.postimg.cc/85NYKFhz/e0c53f57438f54377541e451403c8513.jpg">
+<div class="info">
+<h2>Zinedine Zidane</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Pháp</td></tr>
+<tr><td>Năm sinh:</td><td>1972</td></tr>
+<tr><td>Vị trí:</td><td>Tiền vệ tấn công</td></tr>
+<tr><td>CLB nổi bật:</td><td>Real Madrid</td></tr>
+<tr><td>Quả Bóng Vàng:</td><td>1998</td></tr>
+</table>
+<p>Zidane là huyền thoại người Pháp với kỹ thuật tinh tế và nhãn quan chiến thuật đỉnh cao.
+Ông ghi cú đúp trong chung kết World Cup 1998 và giành Ballon d'Or cùng năm đó.
+Zidane được xem là một trong những tiền vệ vĩ đại nhất lịch sử bóng đá.</p>
+</div>
+</div>
+
+<!-- Benzema -->
+<div class="player">
+<img src="https://i.postimg.cc/PJhdMrqS/4cb744c7228cf5eb15b739cbe2e9cf93.jpg">
+<div class="info">
+<h2>Karim Benzema</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Pháp</td></tr>
+<tr><td>Năm sinh:</td><td>1987</td></tr>
+<tr><td>Vị trí:</td><td>Tiền đạo</td></tr>
+<tr><td>CLB nổi bật:</td><td>Real Madrid</td></tr>
+<tr><td>Quả Bóng Vàng:</td><td>2022</td></tr>
+</table>
+<p>Benzema là tiền đạo toàn diện người Pháp với khả năng làm tường và ghi bàn xuất sắc.
+Anh là nhân tố chủ chốt của Real Madrid CF trong nhiều mùa giải thành công.
+Năm 2022, Benzema giành Quả Bóng Vàng nhờ phong độ chói sáng.</p>
+</div>
+</div>
+
+</div>
+
+<!-- ================= BÓNG RỔ ================= -->
+<div id="basketball" class="section">
+
+<h1>🏀 BÓNG RỔ</h1>
+
+<!-- Michael Jordan -->
+<div class="player">
+<img src="https://i.postimg.cc/B6Cnk1RW/a12fe3712ee2b6a4be86334d3e282793.jpg">
+<div class="info">
+<h2>Michael Jordan</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Mỹ</td></tr>
+<tr><td>Năm sinh:</td><td>1963</td></tr>
+<tr><td>Vị trí:</td><td>Hậu vệ ghi điểm</td></tr>
+<tr><td>Đội nổi bật:</td><td>Chicago Bulls</td></tr>
+<tr><td>Chức vô địch NBA:</td><td>6 lần</td></tr>
+</table>
+<p>Michael Jordan được coi là cầu thủ vĩ đại nhất mọi thời đại.
+Ông giành 6 chức vô địch NBA cùng Chicago Bulls và tạo nên kỷ nguyên huy hoàng những năm 1990.</p>
+</div>
+</div>
+
+<!-- LeBron James -->
+<div class="player">
+<img src="https://i.postimg.cc/TY2tnzVd/Le-Bron-James-(51959977144)-(cropped2).jpg">
+<div class="info">
+<h2>LeBron James</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Mỹ</td></tr>
+<tr><td>Năm sinh:</td><td>1984</td></tr>
+<tr><td>Vị trí:</td><td>Tiền phong</td></tr>
+<tr><td>Đội nổi bật:</td><td>Los Angeles Lakers</td></tr>
+<tr><td>Chức vô địch NBA:</td><td>4 lần</td></tr>
+</table>
+<p>LeBron James là một trong những cầu thủ toàn diện nhất NBA, xuất sắc ở ghi điểm lẫn kiến tạo.
+Anh đã giành 4 chức vô địch NBA và phá nhiều kỷ lục ghi điểm trong lịch sử giải đấu.</p>
+</div>
+</div>
+
+<!-- Kobe Bryant -->
+<div class="player">
+<img src="https://i.postimg.cc/N0fJRhY9/0b66ce5df5fade446748bc8378772caa.jpg">
+<div class="info">
+<h2>Kobe Bryant</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Mỹ</td></tr>
+<tr><td>Năm sinh:</td><td>1978</td></tr>
+<tr><td>Vị trí:</td><td>Hậu vệ ghi điểm</td></tr>
+<tr><td>Đội nổi bật:</td><td>Los Angeles Lakers</td></tr>
+<tr><td>Chức vô địch NBA:</td><td>5 lần</td></tr>
+</table>
+<p>Kobe Bryant là huyền thoại của Los Angeles Lakers, nổi tiếng với tinh thần “Mamba Mentality”.
+Anh giành 5 chức vô địch NBA và được xem là một trong những hậu vệ ghi điểm vĩ đại nhất lịch sử.</p>
+</div>
+</div>
+
+<!-- Magic Johnson -->
+<div class="player">
+<img src="https://i.postimg.cc/BvfDBFrZ/Magic-Johnson.webp">
+<div class="info">
+<h2>Magic Johnson</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Mỹ</td></tr>
+<tr><td>Năm sinh:</td><td>1959</td></tr>
+<tr><td>Vị trí:</td><td>Hậu vệ dẫn bóng</td></tr>
+<tr><td>Đội nổi bật:</td><td>Los Angeles Lakers</td></tr>
+<tr><td>Chức vô địch NBA:</td><td>5 lần</td></tr>
+</table>
+<p>Magic Johnson là huyền thoại dẫn bóng của Los Angeles Lakers thời kỳ “Showtime”.
+Ông giành 5 chức vô địch NBA và nổi tiếng với khả năng kiến tạo và lãnh đạo xuất sắc.</p>
+</div>
+</div>
+
+<!-- Stephen Curry -->
+<div class="player">
+<img src="https://i.postimg.cc/s2QWkK44/48161171650266ed162848b444244783-(1).jpg">
+<div class="info">
+<h2>Stephen Curry</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Mỹ</td></tr>
+<tr><td>Năm sinh:</td><td>1988</td></tr>
+<tr><td>Vị trí:</td><td>Hậu vệ dẫn bóng</td></tr>
+<tr><td>Đội nổi bật:</td><td>Golden State Warriors</td></tr>
+<tr><td>Chức vô địch NBA:</td><td>4 lần</td></tr>
+</table>
+<p>Stephen Curry là người thay đổi bóng rổ hiện đại với khả năng ném 3 điểm siêu hạng.
+Anh cùng Golden State Warriors giành 4 chức vô địch NBA.</p>
+</div>
+</div>
+</div>
+<!-- ================= CẦU LÔNG ================= -->
+<div id="badminton" class="section">
+
+<h1>🏸 CẦU LÔNG</h1>
+
+<!-- Nguyễn Tiến Minh -->
+<div class="player">
+<img src="https://i.postimg.cc/DZytmSy6/photo1658904251880-16589042522162055214126.webp">
+<div class="info">
+<h2>Nguyễn Tiến Minh</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Việt Nam</td></tr>
+<tr><td>Năm sinh:</td><td>1983</td></tr>
+<tr><td>Thể loại:</td><td>Đơn nam</td></tr>
+<tr><td>Thành tích:</td><td>Top 5 thế giới (2010), HCĐ thế giới 2013</td></tr>
+</table>
+<p>Nguyễn Tiến Minh là tay vợt đơn nam xuất sắc nhất lịch sử cầu lông Việt Nam.
+Anh từng lọt top 5 thế giới năm 2010 và giành HCĐ giải vô địch thế giới năm 2013.</p>
+</div>
+</div>
+
+<!-- Lin Dan -->
+<div class="player">
+<img src="https://i.postimg.cc/902wGHsV/photo-1-16273100314881833701236.jpg">
+<div class="info">
+<h2>Lin Dan</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Trung Quốc</td></tr>
+<tr><td>Năm sinh:</td><td>1983</td></tr>
+<tr><td>Thể loại:</td><td>Đơn nam</td></tr>
+<tr><td>Thành tích:</td><td>2 HCV Olympic, 5 lần vô địch thế giới</td></tr>
+</table>
+<p>Lin Dan được mệnh danh là “Super Dan”, một trong những tay vợt vĩ đại nhất lịch sử.
+Anh giành 2 HCV Olympic và 5 chức vô địch thế giới ở nội dung đơn nam.</p>
+</div>
+</div>
+
+<!-- Lee Chong Wei -->
+<div class="player">
+<img src="https://i.postimg.cc/ZK70qNbV/lee-danh-cau-1560454125-156045-7495-1858-1560454467.webp">
+<div class="info">
+<h2>Lee Chong Wei</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Malaysia</td></tr>
+<tr><td>Năm sinh:</td><td>1982</td></tr>
+<tr><td>Thể loại:</td><td>Đơn nam</td></tr>
+<tr><td>Thành tích:</td><td>3 HCB Olympic, số 1 thế giới 349 tuần</td></tr>
+</table>
+<p>Lee Chong Wei là huyền thoại cầu lông Malaysia, nổi tiếng với tốc độ và lối đánh bền bỉ.
+Anh từng giữ vị trí số 1 thế giới trong thời gian dài và giành 3 HCB Olympic.</p>
+</div>
+</div>
+
+<!-- Taufik Hidayat -->
+<div class="player">
+<img src="https://i.postimg.cc/kgRMXhhB/taufik-hidayat-vo-dich-olympic-671edb.jpg">
+<div class="info">
+<h2>Taufik Hidayat</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Indonesia</td></tr>
+<tr><td>Năm sinh:</td><td>1981</td></tr>
+<tr><td>Thể loại:</td><td>Đơn nam</td></tr>
+<tr><td>Thành tích:</td><td>HCV Olympic 2004, VĐTG 2005</td></tr>
+</table>
+<p>Taufik Hidayat nổi tiếng với cú backhand smash uy lực bậc nhất lịch sử cầu lông.
+Anh giành HCV Olympic 2004 và vô địch thế giới năm 2005.</p>
+</div>
+</div>
+
+<!-- Viktor Axelsen -->
+<div class="player">
+<img src="https://i.postimg.cc/9Q9VjwrT/viktor-axelsen-olympic-2020-hcv-2.jpg">
+<div class="info">
+<h2>Viktor Axelsen</h2>
+<table>
+<tr><td>Quốc tịch:</td><td>Đan Mạch</td></tr>
+<tr><td>Năm sinh:</td><td>1994</td></tr>
+<tr><td>Thể loại:</td><td>Đơn nam</td></tr>
+<tr><td>Thành tích:</td><td>2 HCV Olympic (2020, 2024), 2 VĐTG</td></tr>
+</table>
+<p>Viktor Axelsen là ngôi sao hàng đầu của cầu lông hiện đại.
+Anh giành 2 HCV Olympic và nhiều danh hiệu lớn, thống trị nội dung đơn nam những năm gần đây.</p>
+</div>
+</div>
+
+</div>
+</div> <!-- đóng container -->
+
+<script>
+function show(id){
+    document.getElementById("football").style.display="none";
+    document.getElementById("basketball").style.display="none";
+    document.getElementById("badminton").style.display="none";
+    document.getElementById(id).style.display="block";
+}
+
+window.onload=function(){
+    show("football");
+}
+const backBtn = document.createElement("button");
+backBtn.id = "backToTop";
+backBtn.innerHTML = "↑";
+document.body.appendChild(backBtn);
+
+backBtn.style.position = "fixed";
+backBtn.style.bottom = "30px";
+backBtn.style.right = "30px";
+backBtn.style.width = "55px";
+backBtn.style.height = "55px";
+backBtn.style.border = "none";
+backBtn.style.borderRadius = "50%";
+backBtn.style.background = "linear-gradient(45deg,#ff416c,#ff4b2b)";
+backBtn.style.color = "white";
+backBtn.style.fontSize = "22px";
+backBtn.style.cursor = "pointer";
+backBtn.style.boxShadow = "0 8px 20px rgba(0,0,0,0.3)";
+backBtn.style.display = "none";
+backBtn.style.transition = "0.3s";
+backBtn.style.zIndex = "999";
+
+window.onscroll = function(){
+    if(document.documentElement.scrollTop > 300){
+        backBtn.style.display = "block";
+    }else{
+        backBtn.style.display = "none";
+    }
+}
+
+backBtn.onclick = function(){
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+}
+</script>
+
+</body>
+</html>
